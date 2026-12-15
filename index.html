@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignSense</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>🤟 SignSense</h1>
+    <p>Two-way sign language communication: sign to text and speech, speech to sign.</p>
+    <span id="status" class="pill">connecting…</span>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Sign → Text & Speech</h2>
+      <div class="video-wrap">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div id="live-label" class="live-label">–</div>
+      </div>
+      <div class="row">
+        <button id="cam-btn" class="primary">Start camera</button>
+        <button id="space-btn">Space</button>
+        <button id="back-btn">⌫</button>
+        <button id="clear-btn">Clear</button>
+      </div>
+      <label class="small">Recognized text</label>
+      <div id="sentence" class="output">…</div>
+      <button id="speak-btn" class="primary">🔊 Speak aloud</button>
+      <p class="hint">Hold a sign steady for about half a second to add it. Drop your hand to repeat a letter.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Speech → Sign</h2>
+      <div class="row">
+        <button id="rec-btn" class="primary">🎙️ Start recording</button>
+      </div>
+      <form id="text-form" class="row">
+        <input id="text-input" placeholder="…or type a sentence, e.g. What is your name?" autocomplete="off">
+        <button type="submit">Translate</button>
+      </form>
+      <label class="small">Heard</label>
+      <div id="transcript" class="output">…</div>
+      <label class="small">ASL gloss <span id="engine" class="pill subtle"></span></label>
+      <div id="gloss" class="output gloss">…</div>
+      <div id="cards" class="cards"></div>
+    </section>
+  </main>
+
+  <footer>Sign descriptions are learning aids. Learn from Deaf signers and ASL teachers.</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

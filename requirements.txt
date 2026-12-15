@@ -1,0 +1,6 @@
+-r requirements-core.txt
+# Vision: hand landmarks
+mediapipe>=0.10.14
+opencv-python>=4.9
+# Speech: Whisper. Install PyTorch FIRST from the ROCm (AMD) or CUDA index, see README.
+openai-whisper>=20240930

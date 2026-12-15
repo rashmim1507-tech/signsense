@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# Downloaded/trained models and recorded data
+models/*.task
+models/*.part
+data/
+# Keep a trained k-NN model out by default; remove this line to commit yours
+models/*.npz
+.DS_Store
