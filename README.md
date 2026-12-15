@@ -42,7 +42,7 @@ The first version sent every sentence to an LLM served by vLLM. During the live 
 Requirements: Python 3.10–3.12, `ffmpeg` (for Whisper to decode browser audio).
 
 ```bash
-git clone https://github.com/<your-username>/signsense.git
+git clone https://github.com/rashmim1507-tech/signsense.git
 cd signsense
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
